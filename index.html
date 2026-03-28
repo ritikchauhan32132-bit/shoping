@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopping</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(90deg, rgba(0, 110, 189, 1) 0%, rgba(74, 58, 58, 1) 100%);
+        }
+
+        .nav {
+            list-style: none;
+            display: flex;
+            background-color: rgb(71, 145, 206);
+            padding: 20px;
+            margin-top: 0;
+            align-items: center;
+            justify-content: center;
+            font-size: large;
+        }
+
+        .nav li {
+            margin-right: 20px;
+        }
+
+        .nav li a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+            background-color: rgb(13, 173, 173);
+            padding: 5px;
+            border-radius: 12px;
+        }
+
+        .nav li a:hover {
+            background-color: rgb(114, 23, 23);
+            padding: 10px;
+            transition: 0.6s;
+        }
+
+        .main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product1 {
+            background-color: white;
+            color: #0026ff;
+            font-size: large;
+            border-radius: 12px;
+            margin-top: 10px;
+            padding: 10px;
+            text-align: center;
+            width: 250px;
+        }
+
+        .img1 {
+            margin-top: 10px;
+            border-radius: 20px;
+            width: 100%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <ul class="nav">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">PROFILE</a></li>
+        <li><a href="#">CHECK</a></li>
+        <li><a href="#product1">PRODUCT</a></li>
+    </ul>
+
+    <div class="main">
+
+        <div class="product1">
+            <img class="img1" src="bag.jpeg"                alt="Bag">
+            <p>LEGEND BAG FOR HUMAN 😎<br> <del>179999₹</del> &nbsp; 169999₹</p>
+        </div>
+
+        <div class="product1">
+            <img class="img1" src="cemera.jpeg"                alt="Camera">
+            <p>LATEST D-SLR <br> <del>167000₹</del>&nbsp;159000₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="perfume.jpeg"                alt="PROFUME">
+            <p>PRIMIUM PERFUME <br> <del>7999₹</del>&nbsp;6999₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="headphone.jpeg"                alt="HEADPHONE">
+            <p>PRIMIUM HEADPHONE <br> <del>21999₹</del>&nbsp;17999₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="oil.jpeg"                alt="BODY WASH">
+            <p>PRIMIUM BODY-LOTION <br><del>17999₹</del>&nbsp;12999₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="shoes.jpeg"                alt="SHOES">
+            <p>PRIMIUM SHOES <br> <del>27999₹</del>&nbsp;21999₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="facewash.jpeg"                alt="FACEWASH">
+            <p>PRIMIUM FACEWASH FOR DARKNESS <br> <del>31000₹</del>&nbsp;27999₹</p>
+        </div>
+        <div class="product1">
+            <img class="img1" src="laptop.jpeg"                alt="LAPTOP">
+            <p>PRIMIUM LAPTOP <br> <del>137999₹</del>&nbsp;127000₹</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
